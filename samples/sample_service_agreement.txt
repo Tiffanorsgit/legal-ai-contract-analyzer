@@ -1,0 +1,35 @@
+SERVICE AGREEMENT
+
+This Service Agreement is made between Brightline Digital Services Pvt. Ltd. ("Provider") and the Client named in the order form ("Client"). This sample was written for testing and is not a real contract.
+
+1. Services
+The Provider will deliver website maintenance and monthly SEO reports as described in Schedule A.
+
+2. Fees and Payment
+2.1 The Client shall pay a monthly fee of INR 45,000, invoiced on the first day of each month.
+2.2 All invoices are payable Net 90 from the invoice date.
+2.3 Overdue amounts attract a late fee of 2% per month. The onboarding fee of INR 20,000 is non-refundable.
+
+3. Term and Renewal
+This Agreement runs for twelve (12) months and shall automatically renew for successive twelve-month terms unless either party gives sixty (60) days' written notice before the end of the current term.
+
+4. Termination
+4.1 The Provider may terminate this Agreement at any time without cause by giving seven (7) days' notice.
+4.2 The Client may terminate only for material breach that remains uncured for thirty (30) days after written notice.
+
+5. Confidentiality
+Each party shall keep the other party's confidential information secret during the term and for two years after.
+
+6. Intellectual Property
+All right, title and interest in any work product, including content created from Client materials, shall vest in the Provider. The Client receives a non-exclusive licence to use the work product during the term.
+
+7. Liability and Indemnity
+7.1 The Client shall indemnify and hold harmless the Provider against any and all claims, losses and expenses arising out of the use of the services.
+7.2 The Provider's total liability shall not exceed the fees paid in the one month before the claim.
+7.3 The Client waives any claim for consequential damages.
+
+8. Non-Solicitation
+The Client shall not hire any employee of the Provider for a period of 2 years after termination.
+
+9. Governing Law
+This Agreement is governed by the laws of India. The courts at Mumbai shall have exclusive jurisdiction.

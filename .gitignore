@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.log
+.pytest_cache/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+data/*.db
+output/
+*.sqlite3
+service_account.json
